@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Génrateur de rendez-vous</title>
+  <link rel="stylesheet" href="stylesAppRdv.css" />
+</head>
+<body>
+
+  <section class="sectionForm">
+    <form action="" method="post" id="formRDV">
+      <h4 class="titleStyle"> Générateur de rendez-vous</h4>
+      <label for="nom"  class="labelStyle">Nom</label>
+      <input type="text" id="nomUser" name="nom" class="inputStyle" data-key="nom">
+       
+      <label for="prenom" class="labelStyle">Prénom</label>
+      <input type="text" id="prenomUser"  name="prenom" class="inputStyle" data-key="prenom">
+       
+       <label for="langueUser" class="labelStyle">Langue de l'usager</label>
+       <select name="langueUser" class="selectStyle" id="selectLangue" data-key="langueUser">
+          <option value="" class="optionStyle">Choisir une langue</option>
+          <option value="francais" class="optionStyle">Français</option>
+          <option value="anglais" class="optionStyle">Anglais</option>
+          <option value="russe" class="optionStyle">Russe</option>
+          <option value="ukrainien" class="optionStyle">Ukrainien</option>
+          <option value="espagnol" class="optionStyle">Espagnol</option>
+          <option value="persan" class="optionStyle">Farsi</option>
+          <option value="pachto" class="optionStyle">Pachto</option>
+          <option value="dari" class="optionStyle">Dari</option>
+          <option value="arabe" class="optionStyle">Arabe</option>
+          <option value="albanais" class="optionStyle">Albanais</option>
+          <option value="turc" class="optionStyle">Turc</option>
+       </select>
+
+      <label for="typeRdv" class="labelStyle">Type de rendez-vous</label>
+       <select name="typeRdv" class="selectStyle" id="selectTypeRdv" data-key="typeRdv">
+          <option value="" class="optionStyle">Choisir un rendez-vous</option>
+          <option value="postGuda" class="optionStyle">Rendez-vous POST GUDA</option>
+          <option value="ofpra" class="optionStyle">Rendez-vous POST-GUDA + POSTGUDA</option>
+          <option value="bpi" class="optionStyle">Rendez-vous BPI</option>
+          <option value="autre" class="optionStyle">Autre</option>
+       </select>
+
+       <label for="intervenant" class="labelStyle">Intervenant</label>
+       <select name="intervenant" class="selectStyle" id="selectIntervenant" data-key="intervenant">
+          <option value="" class="optionStyle">Choisir un intervenant</option>
+          <option value="Ahmed" class="optionStyle">Ahmed</option>
+          <option value="Aliou" class="optionStyle">Aliou</option>
+          <option value="André" class="optionStyle">André</option>
+          <option value="Cyril" class="optionStyle">Cyril</option>
+           <option value="Déborah" class="optionStyle">Déborah</option>
+            <option value="Loreena" class="optionStyle">Loreena</option>
+             <option value="Nurcan" class="optionStyle">Nurcan</option>
+              <option value="Rusudan" class="optionStyle">Rusudan</option>
+       </select>
+
+       <label for="dateRdv" class="labelStyle">Date du Rendez-vous</label>
+      <input type="date" name="dateRdv" id="dateDuRdv" class="inputStyle" data-key="dateRdv">
+       <label for="heureRdv" class="labelStyle">Heure du Rendez-vous</label>
+      <input type="time" name="heureRdv" id="heureDuRdv" class="inputStyle" data-key="heureRdv">
+       <button type="submit" class="btnStyle" id="btnSubmit">Générer le rendez-vous</button>
+
+
+    </form>
+  </section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+  <script src="scriptAppRdv.js">
+  </script>
+
+</body>
+</html>
